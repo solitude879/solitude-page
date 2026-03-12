@@ -1,0 +1,260 @@
+---
+title: "Quarto 学习笔记"
+toc: true
+toc-depth: 3
+---
+
+## 📖 什么是 Quarto？
+
+[Quarto](https://quarto.org/) 是一个开源的科学与技术出版系统，基于 Pandoc 构建。它可以用来创建：
+
+- 📄 文档（PDF、Word、HTML）
+- 📊 演示文稿
+- 🌐 网站与博客
+- 📚 书籍
+
+::: {.callout-tip}
+## 💡 小贴士
+这个个人网站就是用 Quarto 构建的！通过实践来学习是最好的方式。
+:::
+
+## 🔤 Markdown 基础语法
+
+### 标题
+
+```markdown
+# 一级标题
+## 二级标题
+### 三级标题
+```
+
+### 文本格式
+
+| 语法 | 效果 |
+|------|------|
+| `**粗体**` | **粗体** |
+| `*斜体*` | *斜体* |
+| `` `代码` `` | `代码` |
+| `~~删除线~~` | ~~删除线~~ |
+| `[链接](url)` | [链接](https://quarto.org) |
+
+### 列表
+
+**无序列表：**
+
+- 项目一
+- 项目二
+  - 子项目
+
+**有序列表：**
+
+1. 第一步
+2. 第二步
+3. 第三步
+
+## 📦 Callout Blocks（提示框）
+
+Quarto 提供了多种提示框样式，非常实用：
+
+::: {.callout-note}
+## 📝 Note（笔记）
+这是一个笔记提示框，用于补充说明信息。
+:::
+
+::: {.callout-tip}
+## 💡 Tip（提示）
+这是一个提示框，用于分享有用的技巧。
+:::
+
+::: {.callout-warning}
+## ⚠️ Warning（警告）
+这是一个警告提示框，用于提醒注意事项。
+:::
+
+::: {.callout-important}
+## ❗ Important（重要）
+这是一个重要提示框，用于强调关键信息。
+:::
+
+::: {.callout-caution}
+## 🔥 Caution（注意）
+这是一个注意提示框，用于标记需要谨慎处理的内容。
+:::
+
+## 📑 Tabsets（标签页）
+
+::: {.panel-tabset}
+
+### R 代码
+
+```r
+# R 语言示例
+data <- c(1, 2, 3, 4, 5)
+mean(data)
+```
+
+### Python 代码
+
+```python
+# Python 示例
+data = [1, 2, 3, 4, 5]
+print(sum(data) / len(data))
+```
+
+### Quarto 语法
+
+```markdown
+::: {.panel-tabset}
+### Tab 1
+内容1
+
+### Tab 2
+内容2
+:::
+```
+
+:::
+
+## 📐 Grid 布局
+
+Quarto 支持 12 列网格布局系统：
+
+::: {.grid}
+
+::: {.g-col-6}
+**左侧内容（6列宽）**
+
+这是左侧的内容区域，占据一半宽度。
+:::
+
+::: {.g-col-6}
+**右侧内容（6列宽）**
+
+这是右侧的内容区域，占据一半宽度。
+:::
+
+:::
+
+语法示例：
+
+```markdown
+::: {.grid}
+
+::: {.g-col-6}
+左侧内容
+:::
+
+::: {.g-col-6}
+右侧内容
+:::
+
+:::
+```
+
+## 📊 表格
+
+### 基础表格
+
+| 功能 | 语法 | 说明 |
+|------|------|------|
+| 标题 | `# 标题` | 使用 `#` 号 |
+| 粗体 | `**文字**` | 双星号包裹 |
+| 链接 | `[文字](url)` | 方括号+圆括号 |
+| 图片 | `![alt](path)` | 感叹号+方括号+圆括号 |
+
+## 🖼️ 图片与多媒体
+
+### 插入图片
+
+```markdown
+![图片描述](image.png){width=80%}
+```
+
+### 图片布局
+
+```markdown
+::: {layout-ncol=2}
+![图片1](img1.png)
+
+![图片2](img2.png)
+:::
+```
+
+## 🔗 交叉引用
+
+Quarto 支持对图表、公式等进行交叉引用：
+
+```markdown
+参见 @fig-example 和 @tbl-data
+```
+
+## 📐 数学公式
+
+Quarto 支持 LaTeX 数学公式：
+
+**行内公式：** $E = mc^2$
+
+**独立公式：**
+
+$$
+\bar{x} = \frac{1}{n}\sum_{i=1}^{n}x_i
+$$
+
+语法：
+
+```markdown
+行内公式：$E = mc^2$
+
+独立公式：
+$$
+\bar{x} = \frac{1}{n}\sum_{i=1}^{n}x_i
+$$
+```
+
+## 🌐 网站配置
+
+### _quarto.yml 基本结构
+
+```yaml
+project:
+  type: website
+
+website:
+  title: "网站标题"
+  navbar:
+    left:
+      - href: index.qmd
+        text: 首页
+      - href: about.qmd
+        text: 关于
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+```
+
+### 常用主题
+
+Quarto 内置了多种 Bootstrap 主题：
+
+| 主题名 | 风格 |
+|--------|------|
+| `cosmo` | 现代简洁 |
+| `flatly` | 扁平化 |
+| `journal` | 期刊风格 |
+| `lumen` | 明亮 |
+| `sandstone` | 沙石色调 |
+| `united` | 统一风格 |
+
+## 📚 学习资源
+
+- 🔗 [Quarto 官方文档](https://quarto.org/docs/guide/)
+- 🔗 [Quarto 网站教程](https://quarto.org/docs/websites/)
+- 🔗 [Quarto Gallery](https://quarto.org/docs/gallery/)
+- 🔗 [Awesome Quarto](https://github.com/mcanouil/awesome-quarto)
+
+::: {.callout-note}
+## 📝 持续更新中
+这个页面会随着我的学习进度不断更新，记录更多 Quarto 的使用技巧和心得体会！
+:::

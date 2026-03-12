@@ -1,0 +1,198 @@
+---
+title: "专业技能"
+toc: true
+---
+
+## 🛠️ 技能总览
+
+以下是我在学习和工作中积累的各项技能：
+
+## 🔬 实验技能
+
+::: {.skill-category}
+
+### 土壤检测
+
+::: {.progress-bar}
+::: {.progress-fill style="width: 90%"}
+90%
+:::
+:::
+
+- 土壤样品前处理（研磨、过筛、消解）
+- 重金属含量检测（Pb、Cd、Cr、Hg、As）
+- 有机污染物检测
+- 土壤理化性质分析
+
+### 仪器分析
+
+::: {.progress-bar}
+::: {.progress-fill style="width: 85%"}
+85%
+:::
+:::
+
+- **原子吸收光谱仪 (AAS)** — 火焰法与石墨炉法
+- **气相色谱-质谱联用仪 (GC-MS)** — 有机物定性定量分析
+- **原子荧光光谱仪 (AFS)** — 汞、砷等元素检测
+
+:::
+
+## 🌐 语言能力
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+
+### 英语
+
+::: {.progress-bar}
+::: {.progress-fill style="width: 80%"}
+80%
+:::
+:::
+
+- ✅ 大学英语四级证书 (CET-4)
+- ✅ 大学英语六级证书 (CET-6)
+- 🗣️ 英语口语流利
+- 📖 能够阅读英文专业文献
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+
+### 中文
+
+::: {.progress-bar}
+::: {.progress-fill style="width: 100%"}
+100%
+:::
+:::
+
+- 母语
+- 优秀的书面表达能力
+- 良好的学术写作能力
+
+:::
+
+:::
+
+## 💻 软件技能
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+
+### AutoCAD
+
+::: {.progress-bar}
+::: {.progress-fill .fill-green style="width: 90%"}
+精通
+:::
+:::
+
+- 工程图纸绘制
+- 废水处理工艺流程图
+- 平面布置图设计
+- 三维建模基础
+
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+### Microsoft Office
+
+::: {.progress-bar}
+::: {.progress-fill .fill-green style="width: 85%"}
+熟练
+:::
+:::
+
+- **Word** — 论文排版、报告撰写
+- **Excel** — 数据处理与分析
+- **PowerPoint** — 学术汇报制作
+
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+### 新技能学习中
+
+::: {.progress-bar}
+::: {.progress-fill .fill-blue style="width: 40%"}
+学习中
+:::
+:::
+
+- **Quarto** — 网站与文档制作
+- **R 语言** — 数据分析
+- **Git** — 版本控制
+
+:::
+
+:::
+
+## 🤝 软技能
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-3}
+
+### 沟通协调
+
+::: {.progress-bar}
+::: {.progress-fill .fill-purple style="width: 90%"}
+:::
+:::
+
+善于与团队成员和导师沟通，能够清晰表达自己的想法
+
+:::
+
+::: {.g-col-12 .g-col-md-3}
+
+### 团队合作
+
+::: {.progress-bar}
+::: {.progress-fill .fill-purple style="width: 85%"}
+:::
+:::
+
+在实习和学习中积累了丰富的团队协作经验
+
+:::
+
+::: {.g-col-12 .g-col-md-3}
+
+### 工程设计
+
+::: {.progress-bar}
+::: {.progress-fill .fill-purple style="width: 85%"}
+:::
+:::
+
+具备工程设计制图能力，能够完成工艺方案设计
+
+:::
+
+::: {.g-col-12 .g-col-md-3}
+
+### 学习能力
+
+::: {.progress-bar}
+::: {.progress-fill .fill-purple style="width: 95%"}
+:::
+:::
+
+快速掌握新知识和新技能，适应能力强
+
+:::
+
+:::
+
+## 📜 证书与资质
+
+| 证书名称 | 获得时间 | 备注 |
+|---------|---------|------|
+| 大学英语四级 (CET-4) | 本科期间 | ✅ 已获得 |
+| 大学英语六级 (CET-6) | 本科期间 | ✅ 已获得 |

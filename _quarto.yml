@@ -1,0 +1,32 @@
+project:
+  type: website
+
+website:
+  title: "刘慧 | 个人主页"
+  navbar:
+    background: "#2d6a4f"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: 🏠 首页
+      - href: about.qmd
+        text: 👩 关于我
+      - href: education.qmd
+        text: 🎓 教育背景
+      - href: experience.qmd
+        text: 💼 实习经历
+      - href: skills.qmd
+        text: 🛠️ 专业技能
+      - href: learning-quarto.qmd
+        text: 📖 Quarto学习
+  page-footer:
+    center: "© 2026 刘慧 | 华中农业大学 · 资源利用与植物保护"
+    background: "#2d6a4f"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    lang: zh
